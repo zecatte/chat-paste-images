@@ -1,0 +1,14 @@
+{
+  "id": "chat-paste-images",
+  "title": "Chat Paste Images",
+  "description": "Paste (Ctrl+V) or drag an image into the chat box to share it with everyone, or only the Keeper. The image is shrunk and embedded in the chat message itself, so no file is uploaded to the server. Click an image to enlarge.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "authors": [{ "name": "zecatte" }],
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/chat-paste-images.css"],
+  "languages": [],
+  "url": "https://github.com/zecatte/chat-paste-images",
+  "manifest": "https://raw.githubusercontent.com/zecatte/chat-paste-images/main/module.json",
+  "download": "https://raw.githubusercontent.com/zecatte/chat-paste-images/main/chat-paste-images.zip"
+}

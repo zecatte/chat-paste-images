@@ -1,0 +1,9 @@
+.cpi-wrap { margin: 2px 0; }
+.cpi-wrap img.cpi-img { display: block; max-width: 100%; max-height: 320px; margin: 0 auto; border: 1px solid #0006; border-radius: 3px; cursor: zoom-in; }
+.cpi-wrap .cpi-caption { margin: 4px 0 0; }
+.cpi-overlay { position: fixed; inset: 0; z-index: 100000; background: #000d; display: flex; align-items: center; justify-content: center; cursor: zoom-out; }
+.cpi-overlay img { max-width: 96vw; max-height: 96vh; object-fit: contain; box-shadow: 0 0 30px #000; }
+.cpi-preview img { display: block; max-width: 100%; max-height: 50vh; margin: 0 auto 8px; border: 1px solid #0006; }
+.cpi-preview input { width: 100%; }
+.cpi-preview .cpi-info { font-size: 0.85em; opacity: 0.75; margin-bottom: 6px; text-align: center; }
+.cpi-dropping { outline: 2px dashed #c9a24a; outline-offset: -4px; }
